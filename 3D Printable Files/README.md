@@ -1,10 +1,5 @@
 # 3D Printable Files
 
-> [!WARNING]
-> **Printing is not recommended yet.** These files are ready to review, but small
-> improvements may still land before delivery. Please hold off on printing until this note
-> is removed, to avoid reprinting a part that changes.
-
 The parts you print yourself, as `.3mf`.
 
 > **Not sure which files you need?**
